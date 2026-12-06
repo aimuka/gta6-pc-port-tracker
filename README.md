@@ -4,8 +4,8 @@
 
 本仓库每日自动同步 **Vice Port Radar** 公开观测数据，汇总《GTA 6 (GTA VI)》社区 PC 移植项目的最新进度评分、玩家众测帧率、独立项目档案与 Windows 启动硬性要求。
 
-- **最近同步时间**：2026-12-06 07:07 UTC+8
-- **当前收录项目**：128 个社区仓库/构建
+- **最近同步时间**：2026-12-07 03:24 UTC+8
+- **当前收录项目**：131 个社区仓库/构建
 - **在线工具直达**：
   - [实时进度榜与任务路线](https://gtavi.111mod.com/?lang=zh&utm_source=github&utm_medium=readme)
   - [我的电脑能跑吗？（在线硬件配置检测）](https://gtavi.111mod.com/can-i-run?lang=zh&utm_source=github&utm_medium=readme)
@@ -18,18 +18,18 @@
 
 | 排名 | 项目 / 构建 | 玩家众测分 | 光追模式 | 参考机估算帧率 | 当前阶段 |
 | --- | --- | --- | --- | --- | --- |
-| #1 | [**CNF**](https://gtavi.111mod.com/projects/gamingwithhomie__larp?lang=zh&utm_source=github&utm_medium=readme) | 89.4% | 关光追 | 28.1 FPS | playable |
-| #2 | [**ReVictory-RDNA3**](https://gtavi.111mod.com/projects/VGLALALA__ReVictory-RDNA3?lang=zh&utm_source=github&utm_medium=readme) | 78.6% | 关光追 | 20.9 FPS | playable |
-| #3 | [**VIctory-xmem**](https://gtavi.111mod.com/projects/lobomfz__VIctory-xmem?lang=zh&utm_source=github&utm_medium=readme) | 78.1% | 关光追 | 20.9 FPS | playable |
-| #4 | [**ReVIctory**](https://gtavi.111mod.com/projects/revictory?lang=zh&utm_source=github&utm_medium=readme) | 75.5% | 关光追 | 18.8 FPS | playable |
-| #5 | **Darner** | 75.2% | 关光追 | 19.7 FPS | playable |
-| #6 | [**longroad**](https://gtavi.111mod.com/projects/Lesloo__longroad?lang=zh&utm_source=github&utm_medium=readme) | 72.1% | 关光追 | 16.6 FPS | playable |
-| #7 | [**VIctory-Hydra**](https://gtavi.111mod.com/projects/ToLIManl__VIctory-Hydra?lang=zh&utm_source=github&utm_medium=readme) | 71.6% | 关光追 | 18.0 FPS | playable |
-| #8 | [**Arbor-mix**](https://gtavi.111mod.com/projects/0Arbor0__Arbor-mix?lang=zh&utm_source=github&utm_medium=readme) | 71.3% | 关光追 | 16.9 FPS | playable |
-| #9 | [**Eikkapine's AMD Victory Build**](https://gtavi.111mod.com/projects/eikkapine__jaxe?lang=zh&utm_source=github&utm_medium=readme) | 68.3% | 关光追 | 16.7 FPS | playable |
-| #10 | [**mandy**](https://gtavi.111mod.com/projects/ProjectLeonida__mandy?lang=zh&utm_source=github&utm_medium=readme) | 67.4% | 关光追 | 15.9 FPS | playable |
-| #11 | [**victory-bogdy**](https://gtavi.111mod.com/projects/ByBogdy__victory-bogdy?lang=zh&utm_source=github&utm_medium=readme) | 66.6% | 关光追 | 15.8 FPS | playable |
-| #12 | [**MiniVI**](https://gtavi.111mod.com/projects/Androtim__MiniVI?lang=zh&utm_source=github&utm_medium=readme) | 66.2% | 关光追 | 14.4 FPS | playable |
+| #1 | [**larp-amd**](https://gtavi.111mod.com/projects/iceboerg00__larp-amd?lang=zh&utm_source=github&utm_medium=readme) | 88.4% | 开光追 | 25.1 FPS | playable |
+| #2 | [**CNF**](https://gtavi.111mod.com/projects/gamingwithhomie__larp?lang=zh&utm_source=github&utm_medium=readme) | 88.2% | 关光追 | 26.5 FPS | playable |
+| #3 | [**ReVictory-RDNA3**](https://gtavi.111mod.com/projects/VGLALALA__ReVictory-RDNA3?lang=zh&utm_source=github&utm_medium=readme) | 79.3% | 关光追 | 21.0 FPS | playable |
+| #4 | [**VIctory-xmem**](https://gtavi.111mod.com/projects/lobomfz__VIctory-xmem?lang=zh&utm_source=github&utm_medium=readme) | 78.4% | 关光追 | 20.8 FPS | playable |
+| #5 | **Darner** | 75.9% | 关光追 | 19.9 FPS | playable |
+| #6 | [**ReVIctory**](https://gtavi.111mod.com/projects/revictory?lang=zh&utm_source=github&utm_medium=readme) | 75.8% | 关光追 | 18.8 FPS | playable |
+| #7 | [**Arbor-mix**](https://gtavi.111mod.com/projects/0Arbor0__Arbor-mix?lang=zh&utm_source=github&utm_medium=readme) | 72.5% | 关光追 | 17.5 FPS | playable |
+| #8 | [**victory-bogdy**](https://gtavi.111mod.com/projects/ByBogdy__victory-bogdy?lang=zh&utm_source=github&utm_medium=readme) | 70.4% | 关光追 | 16.3 FPS | playable |
+| #9 | [**MiniVI**](https://gtavi.111mod.com/projects/Androtim__MiniVI?lang=zh&utm_source=github&utm_medium=readme) | 68.1% | 关光追 | 15.4 FPS | playable |
+| #10 | [**Eikkapine's AMD Victory Build**](https://gtavi.111mod.com/projects/eikkapine__jaxe?lang=zh&utm_source=github&utm_medium=readme) | 67.9% | 关光追 | 16.6 FPS | playable |
+| #11 | [**Leila**](https://gtavi.111mod.com/projects/tshadofr__Leila?lang=zh&utm_source=github&utm_medium=readme) | 67.5% | 关光追 | 15.6 FPS | playable |
+| #12 | [**mandy**](https://gtavi.111mod.com/projects/ProjectLeonida__mandy?lang=zh&utm_source=github&utm_medium=readme) | 66.4% | 关光追 | 15.6 FPS | playable |
 
 > 查看完整榜单、历史每日趋势曲线与样本明细，请访问 [Vice Port Radar 首页](https://gtavi.111mod.com/?lang=zh&utm_source=github&utm_medium=readme#labRankings)。
 
