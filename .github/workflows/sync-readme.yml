@@ -1,0 +1,30 @@
+name: Sync GTA 6 PC Port Tracker README
+
+on:
+  schedule:
+    # Daily at 01:00 and 13:00 UTC (09:00 and 21:00 Beijing Time)
+    - cron: "0 1,13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Regenerate bilingual README from Vice Port Radar live catalog
+        run: node scripts/generate_github_tracker_readme.mjs --base-url https://gtavi.111mod.com --out .
+      - name: Commit & push if changed
+        run: |
+          git config user.name "aimuka"
+          git config user.email "331851306+aimuka@users.noreply.github.com"
+          git add README.md README.en.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync GTA 6 PC port tracker rankings"
+            git push
+          fi
