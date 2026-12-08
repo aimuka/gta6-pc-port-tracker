@@ -4,8 +4,8 @@
 
 本仓库每日自动同步 **Vice Port Radar** 公开观测数据，汇总《GTA 6 (GTA VI)》社区 PC 移植项目的最新进度评分、玩家众测帧率、独立项目档案与 Windows 启动硬性要求。
 
-- **最近同步时间**：2026-12-08 07:43 UTC+8
-- **当前收录项目**：135 个社区仓库/构建
+- **最近同步时间**：2026-12-09 06:19 UTC+8
+- **当前收录项目**：139 个社区仓库/构建
 - **在线工具直达**：
   - [实时进度榜与任务路线](https://gtavi.111mod.com/?lang=zh&utm_source=github&utm_medium=readme)
   - [我的电脑能跑吗？（在线硬件配置检测）](https://gtavi.111mod.com/can-i-run?lang=zh&utm_source=github&utm_medium=readme)
@@ -18,18 +18,18 @@
 
 | 排名 | 项目 / 构建 | 玩家众测分 | 光追模式 | 参考机估算帧率 | 当前阶段 |
 | --- | --- | --- | --- | --- | --- |
-| #1 | [**larp-amd**](https://gtavi.111mod.com/projects/iceboerg00__larp-amd?lang=zh&utm_source=github&utm_medium=readme) | 90.5% | 关光追 | 29.7 FPS | playable |
-| #2 | [**CNF**](https://gtavi.111mod.com/projects/gamingwithhomie__larp?lang=zh&utm_source=github&utm_medium=readme) | 89.2% | 关光追 | 26.7 FPS | playable |
-| #3 | [**victory-bogdy**](https://gtavi.111mod.com/projects/ByBogdy__victory-bogdy?lang=zh&utm_source=github&utm_medium=readme) | 85.3% | 开光追 | 23.0 FPS | playable |
-| #4 | **Gimmzy** | 84.7% | 开光追 | 22.6 FPS | playable |
-| #5 | [**VIctory-xmem**](https://gtavi.111mod.com/projects/lobomfz__VIctory-xmem?lang=zh&utm_source=github&utm_medium=readme) | 78.7% | 关光追 | 20.3 FPS | playable |
-| #6 | [**ReVictory-RDNA3**](https://gtavi.111mod.com/projects/VGLALALA__ReVictory-RDNA3?lang=zh&utm_source=github&utm_medium=readme) | 77.9% | 关光追 | 20.4 FPS | playable |
-| #7 | [**ReVIctory**](https://gtavi.111mod.com/projects/revictory?lang=zh&utm_source=github&utm_medium=readme) | 75.8% | 关光追 | 18.7 FPS | playable |
-| #8 | **Darner** | 75.7% | 关光追 | 19.8 FPS | playable |
-| #9 | [**longroad**](https://gtavi.111mod.com/projects/Lesloo__longroad?lang=zh&utm_source=github&utm_medium=readme) | 75.6% | 关光追 | 18.4 FPS | playable |
-| #10 | [**MiniVI**](https://gtavi.111mod.com/projects/Androtim__MiniVI?lang=zh&utm_source=github&utm_medium=readme) | 70.0% | 关光追 | 16.4 FPS | playable |
-| #11 | [**Eikkapine's AMD Victory Build**](https://gtavi.111mod.com/projects/eikkapine__jaxe?lang=zh&utm_source=github&utm_medium=readme) | 67.7% | 关光追 | 16.5 FPS | playable |
-| #12 | [**mandy**](https://gtavi.111mod.com/projects/ProjectLeonida__mandy?lang=zh&utm_source=github&utm_medium=readme) | 67.2% | 关光追 | 15.8 FPS | playable |
+| #1 | [**LarpCity**](https://gtavi.111mod.com/projects/larpcity__larp?lang=zh&utm_source=github&utm_medium=readme) | 88.7% | 关光追 | 27.3 FPS | playable |
+| #2 | [**larp-amd**](https://gtavi.111mod.com/projects/iceboerg00__larp-amd?lang=zh&utm_source=github&utm_medium=readme) | 88.5% | 关光追 | 28.5 FPS | playable |
+| #3 | [**victory-bogdy**](https://gtavi.111mod.com/projects/ByBogdy__victory-bogdy?lang=zh&utm_source=github&utm_medium=readme) | 86.8% | 开光追 | 25.8 FPS | playable |
+| #4 | [**MiniXS**](https://gtavi.111mod.com/projects/Androtim__MiniXS?lang=zh&utm_source=github&utm_medium=readme) | 86.2% | 开光追 | 23.8 FPS | playable |
+| #5 | **Gimmzy** | 84.8% | 开光追 | 22.8 FPS | playable |
+| #6 | [**VIctory-xmem**](https://gtavi.111mod.com/projects/lobomfz__VIctory-xmem?lang=zh&utm_source=github&utm_medium=readme) | 79.5% | 关光追 | 20.8 FPS | playable |
+| #7 | [**ReVictory-RDNA3**](https://gtavi.111mod.com/projects/VGLALALA__ReVictory-RDNA3?lang=zh&utm_source=github&utm_medium=readme) | 78.4% | 关光追 | 20.6 FPS | playable |
+| #8 | [**ReVIctory**](https://gtavi.111mod.com/projects/revictory?lang=zh&utm_source=github&utm_medium=readme) | 76.2% | 关光追 | 18.9 FPS | playable |
+| #9 | **Darner** | 75.4% | 关光追 | 19.7 FPS | playable |
+| #10 | [**longroad**](https://gtavi.111mod.com/projects/Lesloo__longroad?lang=zh&utm_source=github&utm_medium=readme) | 74.5% | 关光追 | 18.0 FPS | playable |
+| #11 | [**Eikkapine's AMD Victory Build**](https://gtavi.111mod.com/projects/eikkapine__jaxe?lang=zh&utm_source=github&utm_medium=readme) | 69.4% | 关光追 | 17.1 FPS | playable |
+| #12 | [**mandy**](https://gtavi.111mod.com/projects/ProjectLeonida__mandy?lang=zh&utm_source=github&utm_medium=readme) | 67.8% | 关光追 | 16.0 FPS | playable |
 
 > 查看完整榜单、历史每日趋势曲线与样本明细，请访问 [Vice Port Radar 首页](https://gtavi.111mod.com/?lang=zh&utm_source=github&utm_medium=readme#labRankings)。
 
