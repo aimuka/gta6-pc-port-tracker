@@ -4,8 +4,8 @@
 
 本仓库每日自动同步 **Vice Port Radar** 公开观测数据，汇总《GTA 6 (GTA VI)》社区 PC 移植项目的最新进度评分、玩家众测帧率、独立项目档案与 Windows 启动硬性要求。
 
-- **最近同步时间**：2026-12-13 16:52 UTC+8
-- **当前收录项目**：165 个社区仓库/构建
+- **最近同步时间**：2026-12-15 17:52 UTC+8
+- **当前收录项目**：171 个社区仓库/构建
 - **在线工具直达**：
   - [实时进度榜与任务路线](https://gtavi.111mod.com/?lang=zh&utm_source=github&utm_medium=readme)
   - [我的电脑能跑吗？（在线硬件配置检测）](https://gtavi.111mod.com/can-i-run?lang=zh&utm_source=github&utm_medium=readme)
@@ -14,19 +14,22 @@
 
 ---
 
-## 一、最新 GTA 6 PC 移植排行榜（Top 9）
+## 一、最新 GTA 6 PC 移植排行榜（Top 12）
 
 | 排名 | 项目 / 构建 | 玩家众测分 | 光追模式 | 参考机估算帧率 | 当前阶段 |
 | --- | --- | --- | --- | --- | --- |
-| #1 | [**vodka**](https://gtavi.111mod.com/projects/skuza-oss__vodka?lang=zh&utm_source=github&utm_medium=readme) | 93.8% | 关光追 | 32.9 FPS | playable |
-| #2 | [**LarpCity**](https://gtavi.111mod.com/projects/larpcity__larp?lang=zh&utm_source=github&utm_medium=readme) | 90.3% | 关光追 | 28.9 FPS | playable |
-| #3 | [**MiniXS**](https://gtavi.111mod.com/projects/Androtim__MiniXS?lang=zh&utm_source=github&utm_medium=readme) | 88.7% | 关光追 | 24.8 FPS | playable |
-| #4 | [**larp-amd**](https://gtavi.111mod.com/projects/iceboerg00__larp-amd?lang=zh&utm_source=github&utm_medium=readme) | 88.1% | 关光追 | 27.4 FPS | playable |
-| #5 | [**larp-xmem**](https://gtavi.111mod.com/projects/DekompileDisDih__larp-xmem?lang=zh&utm_source=github&utm_medium=readme) | 87.1% | 开光追 | 27.1 FPS | playable |
-| #6 | **Gimmzy** | 85.4% | 关光追 | 24.7 FPS | playable |
-| #7 | [**victory-bogdy**](https://gtavi.111mod.com/projects/ByBogdy__victory-bogdy?lang=zh&utm_source=github&utm_medium=readme) | 85.1% | 开光追 | 23.6 FPS | playable |
-| #8 | [**VIctory-xmem**](https://gtavi.111mod.com/projects/lobomfz__VIctory-xmem?lang=zh&utm_source=github&utm_medium=readme) | 83.1% | 关光追 | 23.1 FPS | playable |
-| #9 | [**JustCity**](https://gtavi.111mod.com/projects/JustNowaa__JustCity?lang=zh&utm_source=github&utm_medium=readme) | 81.2% | 关光追 | 23.7 FPS | playable |
+| #1 | [**vodka**](https://gtavi.111mod.com/projects/skuza-oss__vodka?lang=zh&utm_source=github&utm_medium=readme) | 93.3% | 关光追 | 34.1 FPS | playable |
+| #2 | [**vodka-rdna**](https://gtavi.111mod.com/projects/VGLALALA__vodka-rdna?lang=zh&utm_source=github&utm_medium=readme) | 91.9% | 关光追 | 39.2 FPS | playable |
+| #3 | [**larp-amd**](https://gtavi.111mod.com/projects/iceboerg00__larp-amd?lang=zh&utm_source=github&utm_medium=readme) | 90.9% | 关光追 | 29.6 FPS | playable |
+| #4 | [**LarpCity**](https://gtavi.111mod.com/projects/larpcity__larp?lang=zh&utm_source=github&utm_medium=readme) | 90.4% | 关光追 | 29.0 FPS | playable |
+| #5 | [**victory-bogdy**](https://gtavi.111mod.com/projects/ByBogdy__victory-bogdy?lang=zh&utm_source=github&utm_medium=readme) | 89.8% | 开光追 | 28.1 FPS | playable |
+| #6 | [**DarlingLucia**](https://gtavi.111mod.com/projects/Praisser__DarlingLucia?lang=zh&utm_source=github&utm_medium=readme) | 88.6% | 开光追 | 24.4 FPS | playable |
+| #7 | [**MiniXS**](https://gtavi.111mod.com/projects/Androtim__MiniXS?lang=zh&utm_source=github&utm_medium=readme) | 88.5% | 关光追 | 24.6 FPS | playable |
+| #8 | [**larp-xmem**](https://gtavi.111mod.com/projects/DekompileDisDih__larp-xmem?lang=zh&utm_source=github&utm_medium=readme) | 87.0% | 开光追 | 27.0 FPS | playable |
+| #9 | [**ReVive**](https://gtavi.111mod.com/projects/VictoryX-dev__Revive?lang=zh&utm_source=github&utm_medium=readme) | 86.7% | 开光追 | 25.2 FPS | playable |
+| #10 | [**kestrel-next**](https://gtavi.111mod.com/projects/niansi12580__kestrel-next?lang=zh&utm_source=github&utm_medium=readme) | 84.7% | 开光追 | 22.1 FPS | playable |
+| #11 | **Gimmzy** | 84.1% | 开光追 | 21.4 FPS | playable |
+| #12 | [**JustCity**](https://gtavi.111mod.com/projects/JustNowaa__JustCity?lang=zh&utm_source=github&utm_medium=readme) | 9.0% | 关光追 | — | loads |
 
 > 查看完整榜单、历史每日趋势曲线与样本明细，请访问 [Vice Port Radar 首页](https://gtavi.111mod.com/?lang=zh&utm_source=github&utm_medium=readme#labRankings)。
 
