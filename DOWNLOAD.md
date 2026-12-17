@@ -1,7 +1,7 @@
-<!-- vice-port-radar:distribution:v1 9e7f877a3a1d300de0bc420bbeecf62d9a8f66557d7617fadb4d6c9276d89393 -->
+<!-- vice-port-radar:distribution:v1 e91f7b92806bec55d801b4de857ee11c146e9d8207ce0ac258efac3d4991d284 -->
 # Vice Port Radar · Windows x64
 
-**[下载 v1.0.1 安装包（10.8 MiB）](https://github.com/aimuka/gta6-pc-port-tracker/releases/download/v1.0.1/Vice-Port-Radar-x64-setup.exe)** · [校验文件](https://github.com/aimuka/gta6-pc-port-tracker/releases/download/v1.0.1/SHA256SUMS.txt) · [所有版本](https://github.com/aimuka/gta6-pc-port-tracker/releases) · [官网下载页](https://gtavi.111mod.com/download?utm_source=github&utm_medium=readme)
+**[下载 v1.0.2 安装包（10.8 MiB）](https://github.com/aimuka/gta6-pc-port-tracker/releases/download/v1.0.2/Vice-Port-Radar-x64-setup.exe)** · [校验文件](https://github.com/aimuka/gta6-pc-port-tracker/releases/download/v1.0.2/SHA256SUMS.txt) · [所有版本](https://github.com/aimuka/gta6-pc-port-tracker/releases) · [官网下载页](https://gtavi.111mod.com/download?utm_source=github&utm_medium=readme)
 
 Vice Port Radar 用于查询 GTA 6 社区 PC 移植进度与检测电脑配置。此安装包仅包含客户端，不含游戏本体。
 
@@ -17,11 +17,11 @@ Get-FileHash .\Vice-Port-Radar-x64-setup.exe -Algorithm SHA256
 
 将结果与下方 SHA-256 核对。如果不一致，请勿运行安装包。
 
-`03ec1cec5739600a0fcb31e5f36ebcad562c9433d60c487841a7b8698206bdd0`
+`7317539aa224a33f74204b547f4a3d93ca8308b694d17c253d85c7c60d54396e`
 
 各社区构建的启动要求不同，可先[在线检测电脑配置](https://gtavi.111mod.com/can-i-run?lang=zh&utm_source=github&utm_medium=readme)。
 
 ## Windows installation
 
-[Download Vice Port Radar v1.0.1](https://github.com/aimuka/gta6-pc-port-tracker/releases/download/v1.0.1/Vice-Port-Radar-x64-setup.exe) for Windows x64. Choose the .exe file and compare its SHA-256 with the value above before running the installer. The client does not include game files. [Check PC compatibility](https://gtavi.111mod.com/can-i-run?lang=en&utm_source=github&utm_medium=readme).
+[Download Vice Port Radar v1.0.2](https://github.com/aimuka/gta6-pc-port-tracker/releases/download/v1.0.2/Vice-Port-Radar-x64-setup.exe) for Windows x64. Choose the .exe file and compare its SHA-256 with the value above before running the installer. The client does not include game files. [Check PC compatibility](https://gtavi.111mod.com/can-i-run?lang=en&utm_source=github&utm_medium=readme).
 <!-- /vice-port-radar:distribution -->
