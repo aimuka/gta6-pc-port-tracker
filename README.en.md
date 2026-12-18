@@ -4,8 +4,8 @@
 
 An automatically updated index of GTA 6 (GTA VI) community PC port progress, player benchmark rankings, project dossiers, and verified Windows startup requirements powered by **Vice Port Radar**.
 
-- **Last synced**: 2026-12-18 12:52 UTC+8
-- **Tracked projects**: 173 community repositories & builds
+- **Last synced**: 2026-12-19 00:52 UTC+8
+- **Tracked projects**: 174 community repositories & builds
 - **Quick Links**:
   - [Live Mission Route & Player Rankings](https://gtavi.111mod.com/?lang=en&utm_source=github&utm_medium=readme)
   - [Can I Run It? (PC Compatibility Checker)](https://gtavi.111mod.com/can-i-run?lang=en&utm_source=github&utm_medium=readme)
@@ -14,21 +14,22 @@ An automatically updated index of GTA 6 (GTA VI) community PC port progress, pla
 
 ---
 
-## 1. Latest GTA 6 PC Port Leaderboard (Top 11)
+## 1. Latest GTA 6 PC Port Leaderboard (Top 12)
 
 | Rank | Project / Build | Player Score | Ray Tracing | Est. Reference FPS | Milestone |
 | --- | --- | --- | --- | --- | --- |
-| #1 | [**vodka**](https://gtavi.111mod.com/projects/skuza-oss__vodka?lang=en&utm_source=github&utm_medium=readme) | 92.6% | RT on | 28.9 FPS | playable |
-| #2 | **victory-bogdy** | 92.4% | RT on | 28.9 FPS | playable |
-| #3 | [**vodka-rdna**](https://gtavi.111mod.com/projects/VGLALALA__vodka-rdna?lang=en&utm_source=github&utm_medium=readme) | 91.8% | RT on | 31.0 FPS | playable |
-| #4 | [**DarlingLucia**](https://gtavi.111mod.com/projects/Praisser__DarlingLucia?lang=en&utm_source=github&utm_medium=readme) | 89.8% | RT on | 26.6 FPS | playable |
-| #5 | **larp-amd** | 89.4% | RT on | 26.4 FPS | playable |
-| #6 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=en&utm_source=github&utm_medium=readme) | 88.9% | RT on | 27.0 FPS | playable |
-| #7 | [**clancy-larp**](https://gtavi.111mod.com/projects/ka1qux__clancy-larp?lang=en&utm_source=github&utm_medium=readme) | 87.8% | RT on | 22.6 FPS | playable |
-| #8 | [**ReVive**](https://gtavi.111mod.com/projects/VictoryX-dev__Revive?lang=en&utm_source=github&utm_medium=readme) | 87.7% | RT on | 25.8 FPS | playable |
-| #9 | [**LarpCity**](https://gtavi.111mod.com/projects/larpcity__larp?lang=en&utm_source=github&utm_medium=readme) | 87.1% | RT on | 23.7 FPS | playable |
-| #10 | [**yotikz**](https://gtavi.111mod.com/projects/Kosko4578__yotikz?lang=en&utm_source=github&utm_medium=readme) | 86.1% | RT on | 23.6 FPS | playable |
-| #11 | [**Kelvaroq**](https://gtavi.111mod.com/projects/kelvaroq?lang=en&utm_source=github&utm_medium=readme) | 86.0% | RT on | 22.2 FPS | playable |
+| #1 | **PengVIn** | 95.3% | RT on | 31.6 FPS | playable |
+| #2 | [**vodka**](https://gtavi.111mod.com/projects/skuza-oss__vodka?lang=en&utm_source=github&utm_medium=readme) | 93.0% | RT on | 29.1 FPS | playable |
+| #3 | [**vodka-rdna**](https://gtavi.111mod.com/projects/VGLALALA__vodka-rdna?lang=en&utm_source=github&utm_medium=readme) | 92.4% | RT on | 31.4 FPS | playable |
+| #4 | **victory-bogdy** | 92.2% | RT on | 28.5 FPS | playable |
+| #5 | [**DarlingLucia**](https://gtavi.111mod.com/projects/Praisser__DarlingLucia?lang=en&utm_source=github&utm_medium=readme) | 90.2% | RT on | 26.7 FPS | playable |
+| #6 | **larp-amd** | 89.7% | RT on | 26.8 FPS | playable |
+| #7 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=en&utm_source=github&utm_medium=readme) | 89.4% | RT on | 28.4 FPS | playable |
+| #8 | [**clancy-larp**](https://gtavi.111mod.com/projects/ka1qux__clancy-larp?lang=en&utm_source=github&utm_medium=readme) | 87.6% | RT on | 22.3 FPS | playable |
+| #9 | [**ReVive**](https://gtavi.111mod.com/projects/VictoryX-dev__Revive?lang=en&utm_source=github&utm_medium=readme) | 87.6% | RT on | 25.7 FPS | playable |
+| #10 | [**LarpCity**](https://gtavi.111mod.com/projects/larpcity__larp?lang=en&utm_source=github&utm_medium=readme) | 87.3% | RT on | 23.9 FPS | playable |
+| #11 | [**Kelvaroq**](https://gtavi.111mod.com/projects/kelvaroq?lang=en&utm_source=github&utm_medium=readme) | 85.8% | RT on | 22.3 FPS | playable |
+| #12 | [**yotikz**](https://gtavi.111mod.com/projects/Kosko4578__yotikz?lang=en&utm_source=github&utm_medium=readme) | 85.5% | RT on | 23.2 FPS | playable |
 
 ---
 
