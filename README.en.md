@@ -4,7 +4,7 @@
 
 An automatically updated index of GTA 6 (GTA VI) community PC port progress, player benchmark rankings, project dossiers, and verified Windows startup requirements powered by **Vice Port Radar**.
 
-- **Last synced**: 2026-12-20 00:52 UTC+8
+- **Last synced**: 2026-12-20 12:52 UTC+8
 - **Tracked projects**: 175 community repositories & builds
 - **Quick Links**:
   - [Live Mission Route & Player Rankings](https://gtavi.111mod.com/?lang=en&utm_source=github&utm_medium=readme)
@@ -18,18 +18,18 @@ An automatically updated index of GTA 6 (GTA VI) community PC port progress, pla
 
 | Rank | Project / Build | Player Score | Ray Tracing | Est. Reference FPS | Milestone |
 | --- | --- | --- | --- | --- | --- |
-| #1 | **PengVIn** | 96.9% | RT on | 33.9 FPS | playable |
-| #2 | [**vodka**](https://gtavi.111mod.com/projects/skuza-oss__vodka?lang=en&utm_source=github&utm_medium=readme) | 93.6% | RT on | 29.1 FPS | playable |
-| #3 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=en&utm_source=github&utm_medium=readme) | 93.6% | RT on | 29.1 FPS | playable |
-| #4 | **victory-bogdy** | 93.1% | RT on | 29.2 FPS | playable |
-| #5 | [**vodka-rdna**](https://gtavi.111mod.com/projects/VGLALALA__vodka-rdna?lang=en&utm_source=github&utm_medium=readme) | 92.4% | RT on | 31.6 FPS | playable |
-| #6 | [**DarlingLucia**](https://gtavi.111mod.com/projects/Praisser__DarlingLucia?lang=en&utm_source=github&utm_medium=readme) | 90.8% | RT on | 26.7 FPS | playable |
-| #7 | **larp-amd** | 90.2% | RT on | 27.0 FPS | playable |
-| #8 | [**yotikz**](https://gtavi.111mod.com/projects/Kosko4578__yotikz?lang=en&utm_source=github&utm_medium=readme) | 86.2% | RT on | 23.2 FPS | playable |
-| #9 | [**LarpCity**](https://gtavi.111mod.com/projects/larpcity__larp?lang=en&utm_source=github&utm_medium=readme) | 85.7% | RT on | 22.3 FPS | playable |
-| #10 | [**ReVive**](https://gtavi.111mod.com/projects/VictoryX-dev__Revive?lang=en&utm_source=github&utm_medium=readme) | 85.6% | RT on | 24.7 FPS | playable |
-| #11 | [**Kelvaroq**](https://gtavi.111mod.com/projects/kelvaroq?lang=en&utm_source=github&utm_medium=readme) | 85.3% | RT on | 21.8 FPS | playable |
-| #12 | [**VIctory-xmem**](https://gtavi.111mod.com/projects/lobomfz__VIctory-xmem?lang=en&utm_source=github&utm_medium=readme) | 3.0% | RT on | — | groundwork |
+| #1 | [**PengVIn**](https://gtavi.111mod.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=en&utm_source=github&utm_medium=readme) | 96.9% | RT on | 34.5 FPS | playable |
+| #2 | [**vodka**](https://gtavi.111mod.com/projects/skuza-oss__vodka?lang=en&utm_source=github&utm_medium=readme) | 93.5% | RT on | 29.3 FPS | playable |
+| #3 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=en&utm_source=github&utm_medium=readme) | 93.5% | RT on | 29.3 FPS | playable |
+| #4 | **victory-bogdy** | 93.2% | RT on | 29.3 FPS | playable |
+| #5 | [**vodka-rdna**](https://gtavi.111mod.com/projects/VGLALALA__vodka-rdna?lang=en&utm_source=github&utm_medium=readme) | 92.6% | RT on | 31.9 FPS | playable |
+| #6 | **larp-amd** | 90.7% | RT on | 27.2 FPS | playable |
+| #7 | [**DarlingLucia**](https://gtavi.111mod.com/projects/Praisser__DarlingLucia?lang=en&utm_source=github&utm_medium=readme) | 90.1% | RT on | 26.2 FPS | playable |
+| #8 | [**LarpCity**](https://gtavi.111mod.com/projects/larpcity__larp?lang=en&utm_source=github&utm_medium=readme) | 85.7% | RT on | 22.2 FPS | playable |
+| #9 | [**Kelvaroq**](https://gtavi.111mod.com/projects/kelvaroq?lang=en&utm_source=github&utm_medium=readme) | 85.0% | RT on | 21.6 FPS | playable |
+| #10 | [**ReVive**](https://gtavi.111mod.com/projects/VictoryX-dev__Revive?lang=en&utm_source=github&utm_medium=readme) | 84.7% | RT on | 23.8 FPS | playable |
+| #11 | [**VIctory-xmem**](https://gtavi.111mod.com/projects/lobomfz__VIctory-xmem?lang=en&utm_source=github&utm_medium=readme) | 3.0% | RT on | — | groundwork |
+| #12 | [**JustCity**](https://gtavi.111mod.com/projects/JustNowaa__JustCity?lang=en&utm_source=github&utm_medium=readme) | 3.0% | RT on | — | groundwork |
 
 ---
 
