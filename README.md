@@ -4,8 +4,8 @@
 
 本仓库每日自动同步 **Vice Port Radar** 公开观测数据，汇总《GTA 6 (GTA VI)》社区 PC 移植项目的最新进度评分、玩家众测帧率、独立项目档案与 Windows 启动硬性要求。
 
-- **最近同步时间**：2026-12-20 12:52 UTC+8
-- **当前收录项目**：175 个社区仓库/构建
+- **最近同步时间**：2026-12-21 00:52 UTC+8
+- **当前收录项目**：178 个社区仓库/构建
 - **在线工具直达**：
   - [实时进度榜与任务路线](https://gtavi.111mod.com/?lang=zh&utm_source=github&utm_medium=readme)
   - [我的电脑能跑吗？（在线硬件配置检测）](https://gtavi.111mod.com/can-i-run?lang=zh&utm_source=github&utm_medium=readme)
@@ -18,18 +18,18 @@
 
 | 排名 | 项目 / 构建 | 玩家众测分 | 光追模式 | 参考机估算帧率 | 当前阶段 |
 | --- | --- | --- | --- | --- | --- |
-| #1 | [**PengVIn**](https://gtavi.111mod.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=zh&utm_source=github&utm_medium=readme) | 96.9% | 开光追 | 34.5 FPS | playable |
-| #2 | [**vodka**](https://gtavi.111mod.com/projects/skuza-oss__vodka?lang=zh&utm_source=github&utm_medium=readme) | 93.5% | 开光追 | 29.3 FPS | playable |
-| #3 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=zh&utm_source=github&utm_medium=readme) | 93.5% | 开光追 | 29.3 FPS | playable |
-| #4 | **victory-bogdy** | 93.2% | 开光追 | 29.3 FPS | playable |
-| #5 | [**vodka-rdna**](https://gtavi.111mod.com/projects/VGLALALA__vodka-rdna?lang=zh&utm_source=github&utm_medium=readme) | 92.6% | 开光追 | 31.9 FPS | playable |
-| #6 | **larp-amd** | 90.7% | 开光追 | 27.2 FPS | playable |
-| #7 | [**DarlingLucia**](https://gtavi.111mod.com/projects/Praisser__DarlingLucia?lang=zh&utm_source=github&utm_medium=readme) | 90.1% | 开光追 | 26.2 FPS | playable |
-| #8 | [**LarpCity**](https://gtavi.111mod.com/projects/larpcity__larp?lang=zh&utm_source=github&utm_medium=readme) | 85.7% | 开光追 | 22.2 FPS | playable |
-| #9 | [**Kelvaroq**](https://gtavi.111mod.com/projects/kelvaroq?lang=zh&utm_source=github&utm_medium=readme) | 85.0% | 开光追 | 21.6 FPS | playable |
-| #10 | [**ReVive**](https://gtavi.111mod.com/projects/VictoryX-dev__Revive?lang=zh&utm_source=github&utm_medium=readme) | 84.7% | 开光追 | 23.8 FPS | playable |
-| #11 | [**VIctory-xmem**](https://gtavi.111mod.com/projects/lobomfz__VIctory-xmem?lang=zh&utm_source=github&utm_medium=readme) | 3.0% | 开光追 | — | groundwork |
-| #12 | [**JustCity**](https://gtavi.111mod.com/projects/JustNowaa__JustCity?lang=zh&utm_source=github&utm_medium=readme) | 3.0% | 开光追 | — | groundwork |
+| #1 | [**PengVIn**](https://gtavi.111mod.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=zh&utm_source=github&utm_medium=readme) | 97.2% | 开光追 | 35.0 FPS | playable |
+| #2 | [**victory-bogdy**](https://gtavi.111mod.com/projects/radicle.network__zAcnoYcDAjaT2pVwiEwrtdHZ2DRk?lang=zh&utm_source=github&utm_medium=readme) | 93.7% | 开光追 | 29.4 FPS | playable |
+| #3 | [**vodka**](https://gtavi.111mod.com/projects/skuza-oss__vodka?lang=zh&utm_source=github&utm_medium=readme) | 93.6% | 开光追 | 29.4 FPS | playable |
+| #4 | [**vodka-rdna**](https://gtavi.111mod.com/projects/VGLALALA__vodka-rdna?lang=zh&utm_source=github&utm_medium=readme) | 92.4% | 开光追 | 31.9 FPS | playable |
+| #5 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=zh&utm_source=github&utm_medium=readme) | 92.3% | 开光追 | 28.3 FPS | playable |
+| #6 | **larp-amd** | 90.4% | 开光追 | 27.4 FPS | playable |
+| #7 | [**DarlingLucia**](https://gtavi.111mod.com/projects/Praisser__DarlingLucia?lang=zh&utm_source=github&utm_medium=readme) | 90.4% | 开光追 | 26.3 FPS | playable |
+| #8 | [**clancy-larp**](https://gtavi.111mod.com/projects/ka1qux__clancy-larp?lang=zh&utm_source=github&utm_medium=readme) | 86.9% | 开光追 | 21.9 FPS | playable |
+| #9 | [**ReVive**](https://gtavi.111mod.com/projects/VictoryX-dev__Revive?lang=zh&utm_source=github&utm_medium=readme) | 86.3% | 开光追 | 25.7 FPS | playable |
+| #10 | [**LarpCity**](https://gtavi.111mod.com/projects/larpcity__larp?lang=zh&utm_source=github&utm_medium=readme) | 85.7% | 开光追 | 22.6 FPS | playable |
+| #11 | [**Kelvaroq**](https://gtavi.111mod.com/projects/kelvaroq?lang=zh&utm_source=github&utm_medium=readme) | 84.6% | 开光追 | 21.4 FPS | playable |
+| #12 | [**VIctory-xmem**](https://gtavi.111mod.com/projects/lobomfz__VIctory-xmem?lang=zh&utm_source=github&utm_medium=readme) | 0.0% | 开光追 | — | groundwork |
 
 > 查看完整榜单、历史每日趋势曲线与样本明细，请访问 [Vice Port Radar 首页](https://gtavi.111mod.com/?lang=zh&utm_source=github&utm_medium=readme#labRankings)。
 
