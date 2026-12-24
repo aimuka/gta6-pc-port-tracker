@@ -4,8 +4,8 @@
 
 An automatically updated index of GTA 6 (GTA VI) community PC port progress, player benchmark rankings, project dossiers, and verified Windows startup requirements powered by **Vice Port Radar**.
 
-- **Last synced**: 2026-12-24 02:52 UTC+8
-- **Tracked projects**: 174 community repositories & builds
+- **Last synced**: 2026-12-24 13:52 UTC+8
+- **Tracked projects**: 175 community repositories & builds
 - **Quick Links**:
   - [Live Mission Route & Player Rankings](https://gtavi.111mod.com/?lang=en&utm_source=github&utm_medium=readme)
   - [Can I Run It? (PC Compatibility Checker)](https://gtavi.111mod.com/can-i-run?lang=en&utm_source=github&utm_medium=readme)
@@ -18,17 +18,17 @@ An automatically updated index of GTA 6 (GTA VI) community PC port progress, pla
 
 | Rank | Project / Build | Player Score | Ray Tracing | Est. Reference FPS | Milestone |
 | --- | --- | --- | --- | --- | --- |
-| #1 | [**PengVIn**](https://gtavi.111mod.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=en&utm_source=github&utm_medium=readme) | 97.2% | RT on | 36.1 FPS | playable |
-| #2 | [**victory-bogdy**](https://gtavi.111mod.com/projects/radicle.network__zAcnoYcDAjaT2pVwiEwrtdHZ2DRk?lang=en&utm_source=github&utm_medium=readme) | 94.1% | RT on | 29.4 FPS | playable |
-| #3 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=en&utm_source=github&utm_medium=readme) | 93.9% | RT on | 28.3 FPS | playable |
-| #4 | **vodka** | 93.7% | RT on | 29.9 FPS | playable |
-| #5 | **vodka-rdna** | 92.2% | RT on | 32.5 FPS | playable |
-| #6 | [**DarlingLucia**](https://gtavi.111mod.com/projects/Praisser__DarlingLucia?lang=en&utm_source=github&utm_medium=readme) | 90.7% | RT on | 25.6 FPS | playable |
-| #7 | [**tequila**](https://gtavi.111mod.com/projects/neon-agi__tequila?lang=en&utm_source=github&utm_medium=readme) | 89.5% | RT on | 24.7 FPS | playable |
-| #8 | [**ReVive**](https://gtavi.111mod.com/projects/VictoryX-dev__Revive?lang=en&utm_source=github&utm_medium=readme) | 87.9% | RT on | 25.9 FPS | playable |
-| #9 | **LarpCity** | 86.7% | RT on | 23.4 FPS | playable |
-| #10 | [**Kelvaroq**](https://gtavi.111mod.com/projects/kelvaroq?lang=en&utm_source=github&utm_medium=readme) | 86.6% | RT on | 22.5 FPS | playable |
-| #11 | [**clancy-larp**](https://gtavi.111mod.com/projects/ka1qux__clancy-larp?lang=en&utm_source=github&utm_medium=readme) | 85.9% | RT on | 21.1 FPS | playable |
+| #1 | [**PengVIn**](https://gtavi.111mod.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=en&utm_source=github&utm_medium=readme) | 97.5% | RT on | 36.3 FPS | playable |
+| #2 | [**victory-bogdy**](https://gtavi.111mod.com/projects/radicle.network__zAcnoYcDAjaT2pVwiEwrtdHZ2DRk?lang=en&utm_source=github&utm_medium=readme) | 94.3% | RT on | 29.0 FPS | playable |
+| #3 | **vodka** | 93.4% | RT on | 29.2 FPS | playable |
+| #4 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=en&utm_source=github&utm_medium=readme) | 93.4% | RT on | 28.0 FPS | playable |
+| #5 | **vodka-rdna** | 91.4% | RT on | 32.5 FPS | playable |
+| #6 | [**DarlingLucia**](https://gtavi.111mod.com/projects/Praisser__DarlingLucia?lang=en&utm_source=github&utm_medium=readme) | 90.6% | RT on | 25.2 FPS | playable |
+| #7 | [**tequila**](https://gtavi.111mod.com/projects/neon-agi__tequila?lang=en&utm_source=github&utm_medium=readme) | 90.3% | RT on | 25.3 FPS | playable |
+| #8 | [**Kelvaroq**](https://gtavi.111mod.com/projects/kelvaroq?lang=en&utm_source=github&utm_medium=readme) | 87.2% | RT on | 23.2 FPS | playable |
+| #9 | **LarpCity** | 87.0% | RT on | 23.3 FPS | playable |
+| #10 | [**clancy-larp**](https://gtavi.111mod.com/projects/ka1qux__clancy-larp?lang=en&utm_source=github&utm_medium=readme) | 86.1% | RT on | 21.3 FPS | playable |
+| #11 | [**ReVive**](https://gtavi.111mod.com/projects/VictoryX-dev__Revive?lang=en&utm_source=github&utm_medium=readme) | 27.0% | RT on | — | world |
 | #12 | [**kestrel-next**](https://gtavi.111mod.com/projects/niansi12580__kestrel-next?lang=en&utm_source=github&utm_medium=readme) | 27.0% | RT on | — | world |
 
 ---
