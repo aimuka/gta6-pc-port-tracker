@@ -4,8 +4,8 @@
 
 本仓库每日自动同步 **Vice Port Radar** 公开观测数据，汇总《GTA 6 (GTA VI)》社区 PC 移植项目的最新进度评分、玩家众测帧率、独立项目档案与 Windows 启动硬性要求。
 
-- **最近同步时间**：2026-12-25 14:52 UTC+8
-- **当前收录项目**：176 个社区仓库/构建
+- **最近同步时间**：2026-12-26 02:52 UTC+8
+- **当前收录项目**：177 个社区仓库/构建
 - **在线工具直达**：
   - [实时进度榜与任务路线](https://gtavi.111mod.com/?lang=zh&utm_source=github&utm_medium=readme)
   - [我的电脑能跑吗？（在线硬件配置检测）](https://gtavi.111mod.com/can-i-run?lang=zh&utm_source=github&utm_medium=readme)
@@ -14,20 +14,22 @@
 
 ---
 
-## 一、最新 GTA 6 PC 移植排行榜（Top 10）
+## 一、最新 GTA 6 PC 移植排行榜（Top 12）
 
 | 排名 | 项目 / 构建 | 玩家众测分 | 光追模式 | 参考机估算帧率 | 当前阶段 |
 | --- | --- | --- | --- | --- | --- |
-| #1 | [**PengVIn**](https://gtavi.111mod.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=zh&utm_source=github&utm_medium=readme) | 97.2% | 开光追 | 36.1 FPS | playable |
-| #2 | [**victory-bogdy**](https://gtavi.111mod.com/projects/radicle.network__zAcnoYcDAjaT2pVwiEwrtdHZ2DRk?lang=zh&utm_source=github&utm_medium=readme) | 94.5% | 开光追 | 30.5 FPS | playable |
-| #3 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=zh&utm_source=github&utm_medium=readme) | 93.5% | 开光追 | 27.8 FPS | playable |
-| #4 | **vodka-rdna** | 90.8% | 开光追 | 33.3 FPS | playable |
-| #5 | [**DarlingLucia**](https://gtavi.111mod.com/projects/Praisser__DarlingLucia?lang=zh&utm_source=github&utm_medium=readme) | 90.5% | 开光追 | 25.1 FPS | playable |
-| #6 | [**clancy-larp**](https://gtavi.111mod.com/projects/ka1qux__clancy-larp?lang=zh&utm_source=github&utm_medium=readme) | 86.9% | 开光追 | 22.1 FPS | playable |
-| #7 | **LarpCity** | 86.6% | 开光追 | 23.1 FPS | playable |
-| #8 | [**Kelvaroq**](https://gtavi.111mod.com/projects/kelvaroq?lang=zh&utm_source=github&utm_medium=readme) | 86.4% | 开光追 | 21.8 FPS | playable |
-| #9 | [**ReVive**](https://gtavi.111mod.com/projects/VictoryX-dev__Revive?lang=zh&utm_source=github&utm_medium=readme) | 3.0% | 开光追 | — | groundwork |
-| #10 | [**kestrel-next**](https://gtavi.111mod.com/projects/niansi12580__kestrel-next?lang=zh&utm_source=github&utm_medium=readme) | 3.0% | 开光追 | — | groundwork |
+| #1 | [**PengVIn**](https://gtavi.111mod.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=zh&utm_source=github&utm_medium=readme) | 97.2% | 开光追 | 36.0 FPS | playable |
+| #2 | [**Darner**](https://gtavi.111mod.com/projects/radicle.network__z3ULDktgDAGeQZNxJa1e6gfoNzFzt?lang=zh&utm_source=github&utm_medium=readme) | 95.3% | 开光追 | 28.9 FPS | playable |
+| #3 | [**victory-bogdy**](https://gtavi.111mod.com/projects/radicle.network__zAcnoYcDAjaT2pVwiEwrtdHZ2DRk?lang=zh&utm_source=github&utm_medium=readme) | 94.8% | 开光追 | 30.1 FPS | playable |
+| #4 | [**coroq**](https://gtavi.111mod.com/projects/radicle.network__z4UZCHMaBaq3yLXwHoG1q5DXVQL5U?lang=zh&utm_source=github&utm_medium=readme) | 93.5% | 开光追 | 27.2 FPS | playable |
+| #5 | [**yotikz**](https://gtavi.111mod.com/projects/Kosko4578__yotikz?lang=zh&utm_source=github&utm_medium=readme) | 93.2% | 开光追 | 25.2 FPS | playable |
+| #6 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=zh&utm_source=github&utm_medium=readme) | 92.9% | 开光追 | 27.7 FPS | playable |
+| #7 | **vodka-rdna** | 90.6% | 开光追 | 33.2 FPS | playable |
+| #8 | [**clancy-larp**](https://gtavi.111mod.com/projects/ka1qux__clancy-larp?lang=zh&utm_source=github&utm_medium=readme) | 88.5% | 开光追 | 22.6 FPS | playable |
+| #9 | [**Kelvaroq**](https://gtavi.111mod.com/projects/kelvaroq?lang=zh&utm_source=github&utm_medium=readme) | 86.8% | 开光追 | 22.3 FPS | playable |
+| #10 | **LarpCity** | 86.1% | 开光追 | 22.6 FPS | playable |
+| #11 | [**DarlingLucia**](https://gtavi.111mod.com/projects/Praisser__DarlingLucia?lang=zh&utm_source=github&utm_medium=readme) | 27.0% | 开光追 | — | world |
+| #12 | [**ReVive**](https://gtavi.111mod.com/projects/VictoryX-dev__Revive?lang=zh&utm_source=github&utm_medium=readme) | 3.0% | 开光追 | — | groundwork |
 
 > 查看完整榜单、历史每日趋势曲线与样本明细，请访问 [Vice Port Radar 首页](https://gtavi.111mod.com/?lang=zh&utm_source=github&utm_medium=readme#labRankings)。
 

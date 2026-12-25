@@ -4,8 +4,8 @@
 
 An automatically updated index of GTA 6 (GTA VI) community PC port progress, player benchmark rankings, project dossiers, and verified Windows startup requirements powered by **Vice Port Radar**.
 
-- **Last synced**: 2026-12-25 14:52 UTC+8
-- **Tracked projects**: 176 community repositories & builds
+- **Last synced**: 2026-12-26 02:52 UTC+8
+- **Tracked projects**: 177 community repositories & builds
 - **Quick Links**:
   - [Live Mission Route & Player Rankings](https://gtavi.111mod.com/?lang=en&utm_source=github&utm_medium=readme)
   - [Can I Run It? (PC Compatibility Checker)](https://gtavi.111mod.com/can-i-run?lang=en&utm_source=github&utm_medium=readme)
@@ -14,20 +14,22 @@ An automatically updated index of GTA 6 (GTA VI) community PC port progress, pla
 
 ---
 
-## 1. Latest GTA 6 PC Port Leaderboard (Top 10)
+## 1. Latest GTA 6 PC Port Leaderboard (Top 12)
 
 | Rank | Project / Build | Player Score | Ray Tracing | Est. Reference FPS | Milestone |
 | --- | --- | --- | --- | --- | --- |
-| #1 | [**PengVIn**](https://gtavi.111mod.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=en&utm_source=github&utm_medium=readme) | 97.2% | RT on | 36.1 FPS | playable |
-| #2 | [**victory-bogdy**](https://gtavi.111mod.com/projects/radicle.network__zAcnoYcDAjaT2pVwiEwrtdHZ2DRk?lang=en&utm_source=github&utm_medium=readme) | 94.5% | RT on | 30.5 FPS | playable |
-| #3 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=en&utm_source=github&utm_medium=readme) | 93.5% | RT on | 27.8 FPS | playable |
-| #4 | **vodka-rdna** | 90.8% | RT on | 33.3 FPS | playable |
-| #5 | [**DarlingLucia**](https://gtavi.111mod.com/projects/Praisser__DarlingLucia?lang=en&utm_source=github&utm_medium=readme) | 90.5% | RT on | 25.1 FPS | playable |
-| #6 | [**clancy-larp**](https://gtavi.111mod.com/projects/ka1qux__clancy-larp?lang=en&utm_source=github&utm_medium=readme) | 86.9% | RT on | 22.1 FPS | playable |
-| #7 | **LarpCity** | 86.6% | RT on | 23.1 FPS | playable |
-| #8 | [**Kelvaroq**](https://gtavi.111mod.com/projects/kelvaroq?lang=en&utm_source=github&utm_medium=readme) | 86.4% | RT on | 21.8 FPS | playable |
-| #9 | [**ReVive**](https://gtavi.111mod.com/projects/VictoryX-dev__Revive?lang=en&utm_source=github&utm_medium=readme) | 3.0% | RT on | — | groundwork |
-| #10 | [**kestrel-next**](https://gtavi.111mod.com/projects/niansi12580__kestrel-next?lang=en&utm_source=github&utm_medium=readme) | 3.0% | RT on | — | groundwork |
+| #1 | [**PengVIn**](https://gtavi.111mod.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=en&utm_source=github&utm_medium=readme) | 97.2% | RT on | 36.0 FPS | playable |
+| #2 | [**Darner**](https://gtavi.111mod.com/projects/radicle.network__z3ULDktgDAGeQZNxJa1e6gfoNzFzt?lang=en&utm_source=github&utm_medium=readme) | 95.3% | RT on | 28.9 FPS | playable |
+| #3 | [**victory-bogdy**](https://gtavi.111mod.com/projects/radicle.network__zAcnoYcDAjaT2pVwiEwrtdHZ2DRk?lang=en&utm_source=github&utm_medium=readme) | 94.8% | RT on | 30.1 FPS | playable |
+| #4 | [**coroq**](https://gtavi.111mod.com/projects/radicle.network__z4UZCHMaBaq3yLXwHoG1q5DXVQL5U?lang=en&utm_source=github&utm_medium=readme) | 93.5% | RT on | 27.2 FPS | playable |
+| #5 | [**yotikz**](https://gtavi.111mod.com/projects/Kosko4578__yotikz?lang=en&utm_source=github&utm_medium=readme) | 93.2% | RT on | 25.2 FPS | playable |
+| #6 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=en&utm_source=github&utm_medium=readme) | 92.9% | RT on | 27.7 FPS | playable |
+| #7 | **vodka-rdna** | 90.6% | RT on | 33.2 FPS | playable |
+| #8 | [**clancy-larp**](https://gtavi.111mod.com/projects/ka1qux__clancy-larp?lang=en&utm_source=github&utm_medium=readme) | 88.5% | RT on | 22.6 FPS | playable |
+| #9 | [**Kelvaroq**](https://gtavi.111mod.com/projects/kelvaroq?lang=en&utm_source=github&utm_medium=readme) | 86.8% | RT on | 22.3 FPS | playable |
+| #10 | **LarpCity** | 86.1% | RT on | 22.6 FPS | playable |
+| #11 | [**DarlingLucia**](https://gtavi.111mod.com/projects/Praisser__DarlingLucia?lang=en&utm_source=github&utm_medium=readme) | 27.0% | RT on | — | world |
+| #12 | [**ReVive**](https://gtavi.111mod.com/projects/VictoryX-dev__Revive?lang=en&utm_source=github&utm_medium=readme) | 3.0% | RT on | — | groundwork |
 
 ---
 
