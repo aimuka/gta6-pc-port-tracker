@@ -4,8 +4,8 @@
 
 本仓库每日自动同步 **Vice Port Radar** 公开观测数据，汇总《GTA 6 (GTA VI)》社区 PC 移植项目的最新进度评分、玩家众测帧率、独立项目档案与 Windows 启动硬性要求。
 
-- **最近同步时间**：2026-12-28 01:52 UTC+8
-- **当前收录项目**：178 个社区仓库/构建
+- **最近同步时间**：2026-12-28 14:52 UTC+8
+- **当前收录项目**：179 个社区仓库/构建
 - **在线工具直达**：
   - [实时进度榜与任务路线](https://gtavi.111mod.com/?lang=zh&utm_source=github&utm_medium=readme)
   - [我的电脑能跑吗？（在线硬件配置检测）](https://gtavi.111mod.com/can-i-run?lang=zh&utm_source=github&utm_medium=readme)
@@ -18,17 +18,17 @@
 
 | 排名 | 项目 / 构建 | 玩家众测分 | 光追模式 | 参考机估算帧率 | 当前阶段 |
 | --- | --- | --- | --- | --- | --- |
-| #1 | [**PengVIn**](https://gtavi.111mod.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=zh&utm_source=github&utm_medium=readme) | 96.6% | 开光追 | 36.5 FPS | playable |
-| #2 | [**vodka-continued**](https://gtavi.111mod.com/projects/codefloe.com__ClemEsBot1__vodka-continued?lang=zh&utm_source=github&utm_medium=readme) | 96.2% | 开光追 | 31.4 FPS | playable |
-| #3 | [**Suspect**](https://gtavi.111mod.com/projects/DKSus17__Suspect?lang=zh&utm_source=github&utm_medium=readme) | 95.3% | 开光追 | 27.6 FPS | playable |
-| #4 | [**victory-bogdy**](https://gtavi.111mod.com/projects/radicle.network__zAcnoYcDAjaT2pVwiEwrtdHZ2DRk?lang=zh&utm_source=github&utm_medium=readme) | 93.8% | 开光追 | 31.6 FPS | playable |
-| #5 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=zh&utm_source=github&utm_medium=readme) | 93.6% | 开光追 | 27.9 FPS | playable |
-| #6 | [**tequila**](https://gtavi.111mod.com/projects/recompdev__tequila?lang=zh&utm_source=github&utm_medium=readme) | 93.2% | 开光追 | 26.9 FPS | playable |
-| #7 | [**Darner**](https://gtavi.111mod.com/projects/radicle.network__z3ULDktgDAGeQZNxJa1e6gfoNzFzt?lang=zh&utm_source=github&utm_medium=readme) | 92.9% | 开光追 | 27.8 FPS | playable |
-| #8 | [**coroq**](https://gtavi.111mod.com/projects/radicle.network__z4UZCHMaBaq3yLXwHoG1q5DXVQL5U?lang=zh&utm_source=github&utm_medium=readme) | 92.6% | 开光追 | 27.9 FPS | playable |
-| #9 | **vodka-rdna** | 90.3% | 开光追 | 32.6 FPS | playable |
-| #10 | [**Kelvaroq**](https://gtavi.111mod.com/projects/kelvaroq?lang=zh&utm_source=github&utm_medium=readme) | 3.0% | 开光追 | — | groundwork |
-| #11 | **LarpCity** | 3.0% | 开光追 | — | groundwork |
+| #1 | [**PengVIn**](https://gtavi.111mod.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=zh&utm_source=github&utm_medium=readme) | 96.6% | 开光追 | 37.6 FPS | playable |
+| #2 | [**vodka-continued**](https://gtavi.111mod.com/projects/codefloe.com__ClemEsBot1__vodka-continued?lang=zh&utm_source=github&utm_medium=readme) | 96.3% | 开光追 | 30.6 FPS | playable |
+| #3 | [**Suspect**](https://gtavi.111mod.com/projects/DKSus17__Suspect?lang=zh&utm_source=github&utm_medium=readme) | 96.1% | 开光追 | 28.4 FPS | playable |
+| #4 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=zh&utm_source=github&utm_medium=readme) | 94.9% | 开光追 | 28.9 FPS | playable |
+| #5 | [**tequila**](https://gtavi.111mod.com/projects/recompdev__tequila?lang=zh&utm_source=github&utm_medium=readme) | 94.8% | 开光追 | 27.6 FPS | playable |
+| #6 | [**victory-bogdy**](https://gtavi.111mod.com/projects/radicle.network__zAcnoYcDAjaT2pVwiEwrtdHZ2DRk?lang=zh&utm_source=github&utm_medium=readme) | 93.7% | 开光追 | 31.4 FPS | playable |
+| #7 | [**Darner**](https://gtavi.111mod.com/projects/radicle.network__z3ULDktgDAGeQZNxJa1e6gfoNzFzt?lang=zh&utm_source=github&utm_medium=readme) | 92.5% | 开光追 | 28.0 FPS | playable |
+| #8 | [**coroq**](https://gtavi.111mod.com/projects/radicle.network__z4UZCHMaBaq3yLXwHoG1q5DXVQL5U?lang=zh&utm_source=github&utm_medium=readme) | 91.5% | 开光追 | 27.8 FPS | playable |
+| #9 | [**mandy**](https://gtavi.111mod.com/projects/MandyFR__mandy?lang=zh&utm_source=github&utm_medium=readme) | 91.3% | 开光追 | 28.2 FPS | playable |
+| #10 | **vodka-rdna** | 90.3% | 开光追 | 32.3 FPS | playable |
+| #11 | **LarpCity** | 27.0% | 开光追 | — | world |
 
 > 查看完整榜单、历史每日趋势曲线与样本明细，请访问 [Vice Port Radar 首页](https://gtavi.111mod.com/?lang=zh&utm_source=github&utm_medium=readme#labRankings)。
 
