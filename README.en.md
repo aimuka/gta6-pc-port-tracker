@@ -4,7 +4,7 @@
 
 An automatically updated index of GTA 6 (GTA VI) community PC port progress, player benchmark rankings, project dossiers, and verified Windows startup requirements powered by **Vice Port Radar**.
 
-- **Last synced**: 2026-12-29 14:52 UTC+8
+- **Last synced**: 2026-12-30 03:52 UTC+8
 - **Tracked projects**: 180 community repositories & builds
 - **Quick Links**:
   - [Live Mission Route & Player Rankings](https://gtavi.111mod.com/?lang=en&utm_source=github&utm_medium=readme)
@@ -14,22 +14,19 @@ An automatically updated index of GTA 6 (GTA VI) community PC port progress, pla
 
 ---
 
-## 1. Latest GTA 6 PC Port Leaderboard (Top 12)
+## 1. Latest GTA 6 PC Port Leaderboard (Top 9)
 
 | Rank | Project / Build | Player Score | Ray Tracing | Est. Reference FPS | Milestone |
 | --- | --- | --- | --- | --- | --- |
-| #1 | [**Suspect**](https://gtavi.111mod.com/projects/DKSus17__Suspect?lang=en&utm_source=github&utm_medium=readme) | 96.2% | RT on | 28.8 FPS | playable |
-| #2 | [**PengVIn**](https://gtavi.111mod.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=en&utm_source=github&utm_medium=readme) | 96.0% | RT on | 37.7 FPS | playable |
-| #3 | [**vodka-continued**](https://gtavi.111mod.com/projects/codefloe.com__ClemEsBot1__vodka-continued?lang=en&utm_source=github&utm_medium=readme) | 95.7% | RT on | 29.9 FPS | playable |
-| #4 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=en&utm_source=github&utm_medium=readme) | 95.4% | RT on | 28.8 FPS | playable |
-| #5 | [**mandy**](https://gtavi.111mod.com/projects/MandyFR__mandy?lang=en&utm_source=github&utm_medium=readme) | 94.5% | RT on | 30.9 FPS | playable |
-| #6 | [**coroq**](https://gtavi.111mod.com/projects/radicle.network__z4UZCHMaBaq3yLXwHoG1q5DXVQL5U?lang=en&utm_source=github&utm_medium=readme) | 93.7% | RT on | 28.8 FPS | playable |
-| #7 | [**victory-bogdy**](https://gtavi.111mod.com/projects/radicle.network__zAcnoYcDAjaT2pVwiEwrtdHZ2DRk?lang=en&utm_source=github&utm_medium=readme) | 93.6% | RT on | 31.2 FPS | playable |
-| #8 | [**Darner**](https://gtavi.111mod.com/projects/radicle.network__z3ULDktgDAGeQZNxJa1e6gfoNzFzt?lang=en&utm_source=github&utm_medium=readme) | 92.9% | RT on | 30.1 FPS | playable |
-| #9 | [**vcrr**](https://gtavi.111mod.com/projects/sh4rron__vcrr?lang=en&utm_source=github&utm_medium=readme) | 90.3% | RT on | 27.4 FPS | playable |
-| #10 | **vodka-rdna** | 89.4% | RT on | 31.9 FPS | playable |
-| #11 | [**Palmline**](https://gtavi.111mod.com/projects/DismalWraps__Palmline?lang=en&utm_source=github&utm_medium=readme) | 89.0% | RT on | 24.9 FPS | playable |
-| #12 | **larpcity** | 86.6% | RT on | 21.9 FPS | playable |
+| #1 | [**PengVIn**](https://gtavi.111mod.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=en&utm_source=github&utm_medium=readme) | 98.3% | RT on | 38.7 FPS | playable |
+| #2 | [**Suspect**](https://gtavi.111mod.com/projects/DKSus17__Suspect?lang=en&utm_source=github&utm_medium=readme) | 96.7% | RT on | 29.6 FPS | playable |
+| #3 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=en&utm_source=github&utm_medium=readme) | 96.5% | RT on | 30.3 FPS | playable |
+| #4 | [**vodka-continued**](https://gtavi.111mod.com/projects/codefloe.com__ClemEsBot1__vodka-continued?lang=en&utm_source=github&utm_medium=readme) | 96.5% | RT on | 30.0 FPS | playable |
+| #5 | [**Darner**](https://gtavi.111mod.com/projects/radicle.network__z3ULDktgDAGeQZNxJa1e6gfoNzFzt?lang=en&utm_source=github&utm_medium=readme) | 96.5% | RT on | 30.0 FPS | playable |
+| #6 | [**victory-bogdy**](https://gtavi.111mod.com/projects/radicle.network__zAcnoYcDAjaT2pVwiEwrtdHZ2DRk?lang=en&utm_source=github&utm_medium=readme) | 95.5% | RT on | 32.2 FPS | playable |
+| #7 | [**coroq**](https://gtavi.111mod.com/projects/radicle.network__z4UZCHMaBaq3yLXwHoG1q5DXVQL5U?lang=en&utm_source=github&utm_medium=readme) | 95.0% | RT on | 29.0 FPS | playable |
+| #8 | [**mandy**](https://gtavi.111mod.com/projects/MandyFR__mandy?lang=en&utm_source=github&utm_medium=readme) | 93.4% | RT on | 28.5 FPS | playable |
+| #9 | [**clancy-larp**](https://gtavi.111mod.com/projects/ka1qux__clancy-larp?lang=en&utm_source=github&utm_medium=readme) | 92.1% | RT on | 26.5 FPS | playable |
 
 ---
 
