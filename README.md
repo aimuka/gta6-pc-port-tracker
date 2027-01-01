@@ -4,7 +4,7 @@
 
 本仓库每日自动同步 **Vice Port Radar** 公开观测数据，汇总《GTA 6 (GTA VI)》社区 PC 移植项目的最新进度评分、玩家众测帧率、独立项目档案与 Windows 启动硬性要求。
 
-- **最近同步时间**：2027-01-01 14:52 UTC+8
+- **最近同步时间**：2027-01-02 03:52 UTC+8
 - **当前收录项目**：183 个社区仓库/构建
 - **在线工具直达**：
   - [实时进度榜与任务路线](https://gtavi.111mod.com/?lang=zh&utm_source=github&utm_medium=readme)
@@ -14,20 +14,19 @@
 
 ---
 
-## 一、最新 GTA 6 PC 移植排行榜（Top 10）
+## 一、最新 GTA 6 PC 移植排行榜（Top 9）
 
 | 排名 | 项目 / 构建 | 玩家众测分 | 光追模式 | 参考机估算帧率 | 当前阶段 |
 | --- | --- | --- | --- | --- | --- |
-| #1 | [**PengVIn**](https://gtavi.111mod.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=zh&utm_source=github&utm_medium=readme) | 98.3% | 开光追 | 39.3 FPS | playable |
-| #2 | [**vodka-continued**](https://gtavi.111mod.com/projects/radicle.network__z3jnQhPdrqGfy1WTBNJPwV5q1KvCt?lang=zh&utm_source=github&utm_medium=readme) | 97.2% | 开光追 | 30.3 FPS | playable |
-| #3 | [**Suspect**](https://gtavi.111mod.com/projects/DKSus17__Suspect?lang=zh&utm_source=github&utm_medium=readme) | 96.9% | 开光追 | 30.0 FPS | playable |
-| #4 | [**Darner**](https://gtavi.111mod.com/projects/radicle.network__z3ULDktgDAGeQZNxJa1e6gfoNzFzt?lang=zh&utm_source=github&utm_medium=readme) | 96.9% | 开光追 | 30.0 FPS | playable |
-| #5 | [**WingVIn**](https://gtavi.111mod.com/projects/radicle.network__z3LpR11DDTA6XyYrPfBAXGt4DGCho?lang=zh&utm_source=github&utm_medium=readme) | 96.9% | 开光追 | 39.4 FPS | playable |
-| #6 | [**victory-bogdy**](https://gtavi.111mod.com/projects/radicle.network__zAcnoYcDAjaT2pVwiEwrtdHZ2DRk?lang=zh&utm_source=github&utm_medium=readme) | 96.5% | 开光追 | 32.2 FPS | playable |
-| #7 | [**mandy**](https://gtavi.111mod.com/projects/MandyFR__mandy?lang=zh&utm_source=github&utm_medium=readme) | 96.5% | 开光追 | 35.5 FPS | playable |
-| #8 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=zh&utm_source=github&utm_medium=readme) | 96.2% | 开光追 | 30.7 FPS | playable |
-| #9 | [**coroq**](https://gtavi.111mod.com/projects/radicle.network__z4UZCHMaBaq3yLXwHoG1q5DXVQL5U?lang=zh&utm_source=github&utm_medium=readme) | 95.7% | 开光追 | 29.0 FPS | playable |
-| #10 | [**clancy-larp**](https://gtavi.111mod.com/projects/ka1qux__clancy-larp?lang=zh&utm_source=github&utm_medium=readme) | 92.7% | 开光追 | 27.0 FPS | playable |
+| #1 | [**PengVIn**](https://gtavi.111mod.com/projects/radicle.network__z2K8fticzSEZb5PF9YDFk2GHY3V3b?lang=zh&utm_source=github&utm_medium=readme) | 98.6% | 开光追 | 39.2 FPS | playable |
+| #2 | [**Suspect**](https://gtavi.111mod.com/projects/DKSus17__Suspect?lang=zh&utm_source=github&utm_medium=readme) | 97.6% | 开光追 | 30.0 FPS | playable |
+| #3 | [**WingVIn**](https://gtavi.111mod.com/projects/radicle.network__z3LpR11DDTA6XyYrPfBAXGt4DGCho?lang=zh&utm_source=github&utm_medium=readme) | 97.6% | 开光追 | 41.0 FPS | playable |
+| #4 | [**vodka-continued**](https://gtavi.111mod.com/projects/radicle.network__z3jnQhPdrqGfy1WTBNJPwV5q1KvCt?lang=zh&utm_source=github&utm_medium=readme) | 97.2% | 开光追 | 30.3 FPS | playable |
+| #5 | [**Darner**](https://gtavi.111mod.com/projects/radicle.network__z3ULDktgDAGeQZNxJa1e6gfoNzFzt?lang=zh&utm_source=github&utm_medium=readme) | 96.9% | 开光追 | 30.0 FPS | playable |
+| #6 | [**victory-bogdy**](https://gtavi.111mod.com/projects/radicle.network__zAcnoYcDAjaT2pVwiEwrtdHZ2DRk?lang=zh&utm_source=github&utm_medium=readme) | 96.5% | 开光追 | 33.0 FPS | playable |
+| #7 | [**larp-more-better**](https://gtavi.111mod.com/projects/larp-more-better__larp-more-better?lang=zh&utm_source=github&utm_medium=readme) | 96.2% | 开光追 | 30.2 FPS | playable |
+| #8 | [**coroq**](https://gtavi.111mod.com/projects/radicle.network__z4UZCHMaBaq3yLXwHoG1q5DXVQL5U?lang=zh&utm_source=github&utm_medium=readme) | 95.9% | 开光追 | 29.5 FPS | playable |
+| #9 | [**mandy**](https://gtavi.111mod.com/projects/MandyFR__mandy?lang=zh&utm_source=github&utm_medium=readme) | 95.5% | 开光追 | 35.6 FPS | playable |
 
 > 查看完整榜单、历史每日趋势曲线与样本明细，请访问 [Vice Port Radar 首页](https://gtavi.111mod.com/?lang=zh&utm_source=github&utm_medium=readme#labRankings)。
 
